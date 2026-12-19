@@ -1,0 +1,51 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300">
+  <defs>
+    <linearGradient id="green" x1="0" x2="1">
+      <stop offset="0%" stop-color="#16a34a"></stop>
+      <stop offset="100%" stop-color="#86efac"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="300" rx="24" fill="#f0fdf4"></rect>
+  <path d="M0 245 Q200 220 400 245 T800 240 V300 H0Z" fill="#bbf7d0"></path>
+
+  <!-- Rotating recycling symbol -->
+  <g transform="translate(400 125)">
+    <circle r="66" fill="white"></circle>
+    <g fill="none" stroke="url(#green)" stroke-width="12" stroke-linecap="round">
+      <path d="M-30 -30 A44 44 0 0 1 36 -20">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"></animateTransform>
+      </path>
+      <path d="M36 -20 l-3 -19 l20 13"></path>
+      <path d="M35 25 A44 44 0 0 1 -35 25"></path>
+      <path d="M-35 25 l-17 -9 l3 23"></path>
+      <path d="M-38 -17 A44 44 0 0 1 -4 -43"></path>
+      <path d="M-4 -43 l-8 -17 l-12 18"></path>
+    </g>
+  </g>
+
+  <!-- Floating scrap -->
+  <g>
+    <rect x="115" y="175" width="35" height="35" rx="5" fill="#64748b">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="2s" repeatCount="indefinite"></animateTransform>
+    </rect>
+    <rect x="170" y="190" width="27" height="27" rx="4" fill="#f59e0b">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="2.5s" repeatCount="indefinite"></animateTransform>
+    </rect>
+    <path d="M610 205 l20 -40 l20 40Z" fill="#10b981">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="2.2s" repeatCount="indefinite"></animateTransform>
+    </path>
+  </g>
+
+  <!-- Growing plant -->
+  <g transform="translate(680 205)">
+    <path d="M0 35 V0" stroke="#15803d" stroke-width="5" stroke-linecap="round"></path>
+    <path d="M0 12 Q-35 -25 -35 5 Q-20 22 0 12" fill="#22c55e"></path>
+    <path d="M0 0 Q30 -35 36 -5 Q25 12 0 0" fill="#16a34a"></path>
+  </g>
+
+  <text x="400" y="265" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#166534">
+    TURN SCRAP INTO VALUE
+  </text>
+</svg>
